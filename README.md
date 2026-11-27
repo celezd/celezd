@@ -9,11 +9,11 @@
 ## 👾 About me
 
 ```java
-public class Celes {
+public class Celez {
     String role       = "Software Developer in the making";
     String currentJob = "IT Support Analyst";
     String studying   = "Tecnicatura Universitaria en Programación @ UTN";
-    String location   = "Argentina 🇦🇷";
+    String location   = "Argentina";
     String[] focus    = {"Web development", "OOP", "Ethereum", "Automation"};
     String funFact    = "Fixing IT issues by day, writing code by night";
     String lookingFor = "Opportunities to grow as a developer";
