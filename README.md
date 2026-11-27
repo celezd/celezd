@@ -1,4 +1,4 @@
-<h1 align="center">const hello = "Hi, I'm Celez 👋";</h1>
+<h1 align="center">String hello = "Hi, I'm Celez 👋";</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Programming+student+%40+UTN;Java+%7C+Spring+Boot+%7C+Vue.js;Turning+coffee+into+commits;Building+things+one+PR+at+a+time" alt="Typing SVG" />
