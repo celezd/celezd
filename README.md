@@ -43,24 +43,11 @@ public class Celes {
 
 ## 📚 Currently learning
 
-```bash
-$ git log --oneline --learning
-a1b2c3d  Object-Oriented Programming (pillars, polymorphism, UML)
-e4f5g6h  Full-stack web development
-i7j8k9l  Collaborative workflows with Git & GitHub
-m0n1o2p  Web3 & Ethereum (Solidity smart contracts)
-```
+![OOP](https://img.shields.io/badge/OOP-Pillars_%26_UML-00E5FF?style=for-the-badge)
+![Web](https://img.shields.io/badge/Full--stack-Web_Development-4FC08D?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git_%26_GitHub-Collaborative_Workflows-F05032?style=for-the-badge)
+![Web3](https://img.shields.io/badge/Web3-Ethereum_%26_Solidity-627EEA?style=for-the-badge&logo=ethereum&logoColor=white)
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=celezd&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=celezd&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=celezd&theme=tokyonight&hide_border=true" />
-</p>
 
 ## 🤝 Let's connect
 
